@@ -491,7 +491,7 @@ return [
                     'title' => 'App',
                     'items' => [
                         ['label' => 'Naam',    'value' => 'Ownify'],
-                        ['label' => 'Versie',  'value' => 'Beta 52.1'],
+                        ['label' => 'Versie',  'value' => 'Beta 52.2'],
                     ],
                 ],
 
